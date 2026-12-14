@@ -77,8 +77,8 @@ FastAPI   POST /predict    (score + decision from the version's threshold)
 └── senior/    README with decisions, code (scripts, API, tests, SQL), tables, figures and screenshots
 ```
 
-Each folder has its own README, with fold-by-fold numbers and the ± for every conclusion. These
-READMEs, the code comments and the figures are in Portuguese.
+Each folder has its own README (in English and Portuguese), with fold-by-fold numbers and the ±
+for every conclusion. The code, tables and figures are in Portuguese.
 
 ## How to reproduce
 
@@ -89,4 +89,4 @@ Compose to start PostgreSQL with the data, JupyterLab, MLflow and the API.
 1. Clone the course repository and start the environment (`make subir`).
 2. Copy `senior/1_codigo/api/app.py` to `api/app.py` and `senior/1_codigo/tests/` to `tests/`.
 3. Copy the scripts from `senior/1_codigo/` to `entregas/senior/` and run the commands listed in the
-   [senior README](senior/README.md#onde-está-cada-coisa).
+   [senior README](senior/README.md#where-to-find-everything).

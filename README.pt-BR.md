@@ -78,7 +78,8 @@ FastAPI   POST /predict  (nota + decisão pelo threshold da versão)
 └── senior/    README com as decisões, código (scripts, API, testes, SQL), tabelas, figuras e prints
 ```
 
-Cada pasta tem um README próprio, com os números divisão a divisão e o ± de cada conclusão.
+Cada pasta tem um README próprio (em inglês e em português), com os números divisão a divisão e o ±
+de cada conclusão.
 
 ## Como reproduzir
 
@@ -89,4 +90,4 @@ com Docker Compose, o PostgreSQL com os dados, o JupyterLab, o MLflow e a API.
 1. Clone o repositório da disciplina e suba o ambiente (`make subir`).
 2. Copie `senior/1_codigo/api/app.py` para `api/app.py` e `senior/1_codigo/tests/` para `tests/`.
 3. Copie os scripts de `senior/1_codigo/` para `entregas/senior/` e rode os comandos listados no
-   [README do sênior](senior/README.md#onde-está-cada-coisa).
+   [README do sênior](senior/README.pt-BR.md#onde-está-cada-coisa).
