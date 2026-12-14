@@ -90,10 +90,3 @@ com Docker Compose, o PostgreSQL com os dados, o JupyterLab, o MLflow e a API.
 2. Copie `senior/1_codigo/api/app.py` para `api/app.py` e `senior/1_codigo/tests/` para `tests/`.
 3. Copie os scripts de `senior/1_codigo/` para `entregas/senior/` e rode os comandos listados no
    [README do sênior](senior/README.md#onde-está-cada-coisa).
-
-## Sobre
-
-Projeto feito na **Jornada de Dados: Machine Learning** da [Sudoers](https://github.com/sudoers-ai).
-Os dados são sintéticos (uma loja fictícia, a Liga Sudoers). O código-base do ambiente e da trilha é
-da disciplina. As análises, as decisões, a rota `/fila`, os testes, o gatilho de retreino e o modelo
-de atraso de entrega são meus.

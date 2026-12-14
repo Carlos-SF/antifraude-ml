@@ -90,11 +90,3 @@ Compose to start PostgreSQL with the data, JupyterLab, MLflow and the API.
 2. Copy `senior/1_codigo/api/app.py` to `api/app.py` and `senior/1_codigo/tests/` to `tests/`.
 3. Copy the scripts from `senior/1_codigo/` to `entregas/senior/` and run the commands listed in the
    [senior README](senior/README.md#onde-está-cada-coisa).
-
-## About
-
-Built during the **Jornada de Dados: Machine Learning** course by
-[Sudoers](https://github.com/sudoers-ai). The data is synthetic (a fictional store, Liga Sudoers). The
-base code for the environment and the guided steps comes from the course. The analyses, the
-decisions, the `/fila` endpoint, the tests, the retraining trigger and the delivery-delay model are my
-own work.
