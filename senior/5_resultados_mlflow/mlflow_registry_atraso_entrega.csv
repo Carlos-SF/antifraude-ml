@@ -1,0 +1,3 @@
+versao,aliases,threshold,descricao,run_id,criada_em
+1,,0.36062384879114623,"boosting, threshold por capacidade de 20%",4f321ae4050f47f29590f62ef8dd5fa2,2026-12-08 01:27:30.308
+4,candidato,0.4706104007161783,logistica | atraso de entrega | revisa 15% | AP teste 0.188,b4e256ba27bb4214b927d2b1ba944df3,2026-12-13 23:49:56.677

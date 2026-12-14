@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+rootdir: /app
+plugins: anyio-4.16.0, platformdirs-4.14.10, Faker-33.1.0
+collecting ... collected 24 items
+
+tests/test_api_contrato.py::test_health_tem_modelo PASSED                [  4%]
+tests/test_api_contrato.py::test_predict_devolve_probabilidade_e_decisao_coerentes PASSED [  8%]
+tests/test_api_contrato.py::test_predict_e_deterministico PASSED         [ 12%]
+tests/test_api_contrato.py::test_entrada_invalida_e_recusada_com_422[mudanca0] PASSED [ 16%]
+tests/test_api_contrato.py::test_entrada_invalida_e_recusada_com_422[mudanca1] PASSED [ 20%]
+tests/test_api_contrato.py::test_entrada_invalida_e_recusada_com_422[mudanca2] PASSED [ 25%]
+tests/test_api_contrato.py::test_entrada_invalida_e_recusada_com_422[mudanca3] PASSED [ 29%]
+tests/test_api_contrato.py::test_entrada_invalida_e_recusada_com_422[mudanca4] PASSED [ 33%]
+tests/test_api_contrato.py::test_campo_obrigatorio_ausente_e_recusado PASSED [ 37%]
+tests/test_api_contrato.py::test_lote_invalido_e_recusado[corpo0] PASSED [ 41%]
+tests/test_api_contrato.py::test_lote_invalido_e_recusado[corpo1] PASSED [ 45%]
+tests/test_api_contrato.py::test_lote_invalido_e_recusado[corpo2] PASSED [ 50%]
+tests/test_api_contrato.py::test_lote_invalido_e_recusado[corpo3] PASSED [ 54%]
+tests/test_api_contrato.py::test_alias_desconhecido_e_recusado PASSED    [ 58%]
+tests/test_api_contrato.py::test_todos_os_opcionais_nulos_ainda_pontuam PASSED [ 62%]
+tests/test_api_contrato.py::test_campos_opcionais_omitidos_equivalem_a_nulos PASSED [ 66%]
+tests/test_api_contrato.py::test_categoria_nunca_vista_nao_quebra PASSED [ 70%]
+tests/test_api_contrato.py::test_device_id_novo_usa_a_taxa_geral PASSED  [ 75%]
+tests/test_api_contrato.py::test_fila_devolve_os_k_de_maior_nota_em_ordem PASSED [ 79%]
+tests/test_api_contrato.py::test_fila_usa_a_fracao_quando_k_nao_vem_e_limita_k_ao_dia PASSED [ 83%]
+tests/test_api_contrato.py::test_fila_parametros_invalidos[corpo0] PASSED [ 87%]
+tests/test_api_contrato.py::test_fila_parametros_invalidos[corpo1] PASSED [ 91%]
+tests/test_api_contrato.py::test_fila_parametros_invalidos[corpo2] PASSED [ 95%]
+tests/test_api_contrato.py::test_promocao_e_rollback_so_pelo_alias PASSED [100%]
+
+=============================== warnings summary ===============================
+../usr/local/lib/python3.11/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 24 passed, 1 warning in 6.24s =========================

@@ -1,0 +1,28 @@
+﻿etapa;run;inicio;cv_ap;cv_ap_desvio;cv_auc;cv_pegas_10;treino_ap;threshold;teste_ap;teste_auc;teste_pegas_10;teste_precisao;teste_recall;novos_ap;novos_auc;params
+1;dummy;2026-12-13 18:03:25;0,0648;0,0105;0,4701;0,0464;0,0681;;;;;;;;;modelo=dummy
+1;primeiro_modelo;2026-12-13 18:03:25;0,4394;0,1017;0,8624;0,4948;0,5028;;;;;;;;;modelo=logistica | colunas=numericas+booleanas
+2;imputacao_moda;2026-12-13 18:03:32;0,4947;0,1221;0,8912;0,5670;0,6375;;;;;;;;;num=mediana | cat=moda
+2;imputacao;2026-12-13 18:03:33;0,5021;0,1290;0,8921;0,5876;0,6659;;;;;;;;;num=mediana+indicador | cat=desconhecido
+3;features;2026-12-13 18:03:41;0,5259;0,1098;0,9017;0,6289;0,7041;;;;;;;;;features_criadas=8
+4;codificacao_sem;2026-12-13 18:03:55;0,5259;0,1098;0,9017;0,6289;0,7041;;;;;;;;;device_id=sem device_id
+4;codificacao_ohe;2026-12-13 18:03:56;0,4342;0,0610;0,8647;0,5052;0,9936;;;;;;;;;device_id=OHE
+4;codificacao_te_ingenuo;2026-12-13 18:03:56;0,3590;0,0739;0,8509;0,5103;0,9760;;;;;;;;;device_id=TE ingenuo
+4;codificacao_te_oof;2026-12-13 18:03:56;0,5152;0,1007;0,8984;0,6134;0,8953;;;;;;;;;device_id=TE-OOF
+4;codificacao;2026-12-13 18:03:56;0,5224;0,1089;0,9024;0,6134;0,8321;;;;;;;;;device_id=TE-OOF temporal
+5;escala_sem;2026-12-13 18:04:13;0,1088;0,0707;0,5937;0,2010;0,1189;;;;;;;;;modelo=logistica | escala=sem escala
+5;escala_normalizacao;2026-12-13 18:04:13;0,5486;0,1052;0,9041;0,6546;0,8869;;;;;;;;;modelo=logistica | escala=normalizacao
+5;escala;2026-12-13 18:04:13;0,5224;0,1089;0,9024;0,6134;0,8321;;;;;;;;;modelo=logistica | escala=padronizacao
+5;escala_pca;2026-12-13 18:04:17;0,5283;0,1186;0,9046;0,6495;0,7908;;;;;;;;;modelo=logistica | escala=padronizacao | reducao=pca_95
+6;regularizacao;2026-12-13 18:04:31;0,5727;0,1207;0,9221;0,6804;0,7868;;;;;;;;;penalidade=l1 | C=0.3
+6;boosting_sem_freio;2026-12-13 18:04:31;0,5305;0,1244;0,8999;0,6237;1,0000;;;;;;;;;
+6;boosting_com_freio;2026-12-13 18:04:32;0,5872;0,1080;0,9114;0,6392;0,9275;;;;;;;;;
+7;logistica_l1;2026-12-13 18:04:54;0,5727;0,1207;0,9221;0,6804;0,7868;;;;;;;;;familia=logistica_l1
+7;random_forest;2026-12-13 18:04:54;0,6169;0,0855;0,9302;0,6753;0,9805;;;;;;;;;familia=random_forest
+7;boosting;2026-12-13 18:04:54;0,5872;0,1080;0,9114;0,6392;0,9275;;;;;;;;;familia=boosting
+9;prova_final;2026-12-13 18:05:15;;;;;;;0,7565;0,9690;0,7863;0,5291;0,8547;;;modelo=random_forest
+9;random_forest;2026-12-13 18:05:15;0,6169;0,0855;0,9302;0,6753;0,9805;0,1785;0,7565;0,9690;0,7863;0,5291;0,8547;;;
+9;logistica_l1;2026-12-13 18:05:17;0,5727;0,1207;0,9221;0,6804;0,7868;0,1658;0,7685;0,9624;0,7778;0,5650;0,8547;;;
+8;threshold;2026-12-13 18:05:21;;;;;;0,1785;;;;;;;;criterio=capacidade | modelo=random_forest
+10;api;2026-12-13 18:05:28;;;;;;;;;;;;;;versao=4 | desafiante=5 | promovida=5 | voltou=4 | pedido_invalido=422
+11;monitoramento;2026-12-13 18:05:38;;;;;;;;;;;;0,5817;;pedidos=186 | versao=4
+11;retreino;2026-12-13 18:05:42;0,6825;0,0710;0,9523;0,7450;0,9758;0,1884;;;;;;;;

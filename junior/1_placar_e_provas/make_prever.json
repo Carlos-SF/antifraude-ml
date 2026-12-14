@@ -1,0 +1,18 @@
+{
+    "modelo": "antifraude",
+    "alias": "champion",
+    "versao": "4",
+    "threshold": 0.17846980397141685,
+    "resultados": [
+        {
+            "id_pedido": 1,
+            "probabilidade": 0.0245515873015873,
+            "revisar": false
+        },
+        {
+            "id_pedido": 2,
+            "probabilidade": 0.7994283376594589,
+            "revisar": true
+        }
+    ]
+}

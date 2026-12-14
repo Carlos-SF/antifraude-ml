@@ -1,0 +1,9 @@
+hoje,maduro_ate,pedidos_maduros,fraudes_maduras,pedidos_14d,psi_nota,psi_max_coluna,coluna_psi_max,fila_threshold_fixo,maduros_desde_treino,dias_desde_treino,decisao,motivos,ap,ap_ic90_inf,ap_ic90_sup
+2026-07-13,2026-07-09,164,11,265,0.112,0.061,uf_compra,0.125,164,10,NADA,"volume insuficiente para julgar a AP (164 pedidos, 11 fraudes maduras)",,,
+2026-07-20,2026-07-16,347,25,392,0.079,0.037,uf_compra,0.117,347,17,NADA,tudo dentro do esperado,0.726,0.58,0.859
+2026-07-27,2026-07-23,549,43,384,0.087,0.03,categoria_principal,0.143,549,24,NADA,tudo dentro do esperado,0.714,0.605,0.812
+2026-08-03,2026-07-30,730,59,386,0.124,0.037,dispositivo_modelo,0.142,730,31,NADA,tudo dentro do esperado,0.746,0.659,0.825
+2026-08-10,2026-08-06,769,60,412,0.134,0.033,forma_pagamento,0.114,933,38,NADA,tudo dentro do esperado,0.748,0.658,0.825
+2026-08-17,2026-08-13,802,69,405,0.131,0.054,categoria_principal,0.126,1149,45,RETREINAR,rotina: 1149 pedidos maduros novos / 45 dias desde o treino,0.762,0.685,0.834
+2026-08-24,2026-08-20,798,65,387,0.181,0.047,categoria_principal,0.132,1347,52,RETREINAR,rotina: 1347 pedidos maduros novos / 52 dias desde o treino,0.788,0.706,0.859
+2026-08-31,2026-08-27,795,62,369,0.259,0.078,qtd_outras_contas_no_dispositivo,0.127,1525,59,RETREINAR,"drift: PSI nota 0.26, máx coluna 0.08 (qtd_outras_contas_no_dispositivo) | rotina: 1525 pedidos maduros novos / 59 dias desde o treino",0.778,0.7,0.851

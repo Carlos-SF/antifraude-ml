@@ -1,0 +1,7 @@
+﻿versao;aliases;descricao;threshold;registrada_em
+1;;random_forest;0,178;2026-12-07 21:45
+2;;logistica_l1;0,166;2026-12-07 21:45
+3;;random_forest (retreino);0,188;2026-12-07 21:47
+4;@champion;random_forest;0,178;2026-12-13 18:05
+5;@challenger;logistica_l1;0,166;2026-12-13 18:05
+6;@candidato;random_forest (retreino);0,188;2026-12-13 18:05

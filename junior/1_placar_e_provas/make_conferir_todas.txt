@@ -1,0 +1,127 @@
+
+Conferindo a etapa 1  (O problema e a régua)
+
+  ✅ run 'dummy' gravado no MLflow
+  ✅ run 'dummy': cv_ap = 0,065, como esperado
+  ✅ run 'primeiro_modelo' gravado no MLflow
+  ✅ run 'primeiro_modelo': cv_ap = 0,439, como esperado
+
+✅ Etapa 1 concluída!
+
+
+Conferindo a etapa 2  (Imputação)
+
+  ✅ run 'imputacao_moda' gravado no MLflow
+  ✅ run 'imputacao_moda': cv_ap = 0,495, como esperado
+  ✅ run 'imputacao' gravado no MLflow
+  ✅ run 'imputacao': cv_ap = 0,502, como esperado
+
+✅ Etapa 2 concluída!
+
+
+Conferindo a etapa 3  (Feature engineering)
+
+  ✅ run 'features' gravado no MLflow
+  ✅ run 'features': cv_ap = 0,526, como esperado
+
+✅ Etapa 3 concluída!
+
+
+Conferindo a etapa 4  (Codificação: OHE e TE-OOF)
+
+  ✅ run 'codificacao_sem' gravado no MLflow
+  ✅ run 'codificacao_sem': cv_ap = 0,526, como esperado
+  ✅ run 'codificacao_ohe' gravado no MLflow
+  ✅ run 'codificacao_ohe': cv_ap = 0,434, como esperado
+  ✅ run 'codificacao_te_ingenuo' gravado no MLflow
+  ✅ run 'codificacao_te_ingenuo': cv_ap = 0,359, como esperado
+  ✅ run 'codificacao_te_oof' gravado no MLflow
+  ✅ run 'codificacao_te_oof': cv_ap = 0,515, como esperado
+  ✅ run 'codificacao' gravado no MLflow
+  ✅ run 'codificacao': cv_ap = 0,522, como esperado
+
+✅ Etapa 4 concluída!
+
+
+Conferindo a etapa 5  (Normalização e padronização)
+
+  ✅ run 'escala_sem' gravado no MLflow
+  ✅ run 'escala_normalizacao' gravado no MLflow
+  ✅ run 'escala_normalizacao': cv_ap = 0,549, como esperado
+  ✅ run 'escala' gravado no MLflow
+  ✅ run 'escala': cv_ap = 0,522, como esperado
+  ✅ run 'escala_pca' gravado no MLflow
+  ✅ run 'escala_pca': cv_ap = 0,528, como esperado
+
+✅ Etapa 5 concluída!
+
+
+Conferindo a etapa 6  (Regularização)
+
+  ✅ run 'regularizacao' gravado no MLflow
+  ✅ run 'regularizacao': cv_ap = 0,573, como esperado
+  ✅ run 'boosting_sem_freio' gravado no MLflow
+  ✅ run 'boosting_sem_freio': cv_ap = 0,531, como esperado
+  ✅ run 'boosting_com_freio' gravado no MLflow
+  ✅ run 'boosting_com_freio': cv_ap = 0,587, como esperado
+
+✅ Etapa 6 concluída!
+
+
+Conferindo a etapa 7  (Modelagem: três famílias)
+
+  ✅ run 'logistica_l1' gravado no MLflow
+  ✅ run 'logistica_l1': cv_ap = 0,573, como esperado
+  ✅ run 'random_forest' gravado no MLflow
+  ✅ run 'random_forest': cv_ap = 0,617, como esperado
+  ✅ run 'boosting' gravado no MLflow
+  ✅ run 'boosting': cv_ap = 0,587, como esperado
+
+✅ Etapa 7 concluída!
+
+
+Conferindo a etapa 8  (Threshold)
+
+  ✅ run 'threshold' gravado no MLflow
+  ✅ run 'threshold': threshold = 0,178, como esperado
+
+✅ Etapa 8 concluída!
+
+
+Conferindo a etapa 9  (Prova final e registro)
+
+  ✅ modelo 'antifraude' registrado, com 6 versões
+  ✅ alias @champion aponta para a versão 4
+  ✅ @champion: threshold 0,178 gravado na versão
+  ✅ @champion carrega do registry e prevê
+  ✅ alias @challenger aponta para a versão 5
+  ✅ @challenger: threshold 0,166 gravado na versão
+  ✅ @challenger carrega do registry e prevê
+  ✅ run 'prova_final': teste_ap = 0,757, como esperado
+
+✅ Etapa 9 concluída!
+
+
+Conferindo a etapa 10  (A API)
+
+  ✅ a API está no ar
+  ✅ a API serve a versão 4, a mesma do @champion no registry
+  ✅ /predict: 25 pedidos, mesma probabilidade do modelo carregado do registry
+  ✅ /predict: a decisão 'revisar' usa o threshold da versão (0,178)
+  ✅ pedido inválido é recusado com 422 (o contrato de entrada funciona)
+  ✅ /predict?alias=challenger responde com a versão 5
+  ✅ run 'api': a versão 5 foi promovida e o rollback devolveu a 4
+  ✅ run 'api': as notas gravadas são as da versão 4 (média 0,090)
+
+✅ Etapa 10 concluída!
+
+
+Conferindo a etapa 11  (Monitoramento e retreino)
+
+  ✅ run 'monitoramento' gravado no MLflow
+  ✅ run 'monitoramento': novos_ap = 0,582, como esperado
+  ✅ o retreino virou a versão 6, com o alias @candidato
+  ✅ @candidato: threshold 0,188 gravado na versão
+
+✅ Etapa 11 concluída!
+

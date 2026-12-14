@@ -1,0 +1,23 @@
+NAME          SERVICE    STATUS
+ml_api        api        Up 2 hours (healthy)
+ml_jupyter    jupyter    Up 2 hours (healthy)
+ml_mlflow     mlflow     Up 2 hours (healthy)
+ml_postgres   postgres   Up 2 hours (healthy)
+
+O seu placar
+
+  Etapa  1  O problema e a régua             ✅ concluída
+  Etapa  2  Imputação                        ✅ concluída
+  Etapa  3  Feature engineering              ✅ concluída
+  Etapa  4  Codificação: OHE e TE-OOF        ✅ concluída
+  Etapa  5  Normalização e padronização      ✅ concluída
+  Etapa  6  Regularização                    ✅ concluída
+  Etapa  7  Modelagem: três famílias         ✅ concluída
+  Etapa  8  Threshold                        ✅ concluída
+  Etapa  9  Prova final e registro           ✅ concluída
+  Etapa 10  A API                            ✅ concluída
+  Etapa 11  Monitoramento e retreino         ✅ concluída
+
+  ███████████  11 de 11 etapas concluídas
+  🏁 Trilha completa. Siga para os desafios: desafios/desafios.md
+
