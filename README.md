@@ -98,5 +98,3 @@ Built during the **Jornada de Dados: Machine Learning** course by
 base code for the environment and the guided steps comes from the course. The analyses, the
 decisions, the `/fila` endpoint, the tests, the retraining trigger and the delivery-delay model are my
 own work.
-
-**Carlos Alberto da Silva Filho** · [GitHub](https://github.com/Carlos-SF)

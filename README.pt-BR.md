@@ -97,5 +97,3 @@ Projeto feito na **Jornada de Dados: Machine Learning** da [Sudoers](https://git
 Os dados são sintéticos (uma loja fictícia, a Liga Sudoers). O código-base do ambiente e da trilha é
 da disciplina. As análises, as decisões, a rota `/fila`, os testes, o gatilho de retreino e o modelo
 de atraso de entrega são meus.
-
-**Carlos Alberto da Silva Filho** · [GitHub](https://github.com/Carlos-SF)
